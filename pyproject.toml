@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ultrst-armada-skipopy"
+version = "0.1.0"
+description = "Skipo application builder and composition engine for Python (ULTRST-Armada)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "ultrst-armada-gutpy @ git+https://github.com/dinilmusick/GutPY.git",
+    "ultrst-armada-krnlpy @ git+https://github.com/dinilmusick/KrnlPY.git",
+    "ultrst-armada-frnlpy @ git+https://github.com/dinilmusick/FrnlPY.git",
+    "ultrst-armada-klokspy @ git+https://github.com/dinilmusick/KloksPY.git",
+    "ultrst-armada-flokspy @ git+https://github.com/dinilmusick/FloksPY.git",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
